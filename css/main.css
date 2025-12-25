@@ -1,0 +1,180 @@
+@font-face {
+  font-display: swap; 
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/manrope-v20-latin-regular.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/manrope-v20-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/manrope-v20-latin-600.woff2') format('woff2');
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: 'Manrope';
+    scroll-behavior: smooth;
+}
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+body{
+    background-color: #000000;
+}
+
+.site-header {
+    height: 100vh;
+    position: relative;
+    background-image: url(../img/backgraund-img.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-top: 50px;
+}
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.header-logo-link {
+    display: inline-block;
+}
+.header-content {
+    margin-top: 50px;
+    color: rgba(0, 0, 0, 1);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0%;
+}
+.header-btn {
+    width: 221px;
+    position: absolute;
+    margin: 0 auto;
+    bottom: 100px;
+    padding: 14px 0 ;
+    background-color: transparent;
+    border: none;
+    box-sizing: border-box;
+    border: 4px solid rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, 1);    
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s all linear;
+}
+
+/* hero section start  */
+.hero-section {
+    padding: 200px 0;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 42px;
+}
+.hero:last-child{
+    margin-top: 100px;
+    flex-direction: row-reverse;
+}
+.hero-wrapper {
+    width: 528px;
+}
+.her-title {
+    margin-bottom: 16px;
+    color: rgba(255, 255, 255, 1);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+}
+.hero-text {
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+/* utility section start  */
+.utility + .utility {
+    margin-top: 80px;
+}
+.utility-wrapper {
+    width: 972px;
+}
+.utility-title {
+    color: rgba(255, 255, 255, 1);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+}
+.utility-text {
+    color: rgba(255, 255, 255, 1);
+    margin: 16px 0 32px 0 ;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+/* performance section start  */
+.performance-section {
+    margin-top: 31px;
+    padding-top: 169px;
+    padding-bottom: 70px;
+    background-image: url(../img/background-black.-imgjpg.png);
+    background-repeat: no-repeat;
+    background-position: top right;  
+}
+.performance-title {
+    color: rgba(255, 255, 255, 1);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+}
+.performance-text {
+    color: rgba(255, 255, 255, 1);
+    margin: 16px 0 32px 0 ;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+/* footer start  */
+.site-footer {
+    padding: 130px 0;
+}
+.footer {
+    text-align: center;
+}
+.footer-fixed-arrow{
+    position: fixed;
+    bottom: 100px;
+    right: 85px;
+}
